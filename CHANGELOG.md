@@ -10,7 +10,7 @@
 
 ### Internal
 
-- sync, no code changes [skip ci]
+- sync, no code changes
 - Bump the minor-and-patch group with 1 update
 - Bump the minor-and-patch group with 2 updates
 
@@ -24,12 +24,12 @@
 
 ### Added
 
-- add max generation collection thresholds to CI environment variables [skip ci]
+- add max generation collection thresholds to CI environment variables
 
 ### Fixed
 
 - disable AoT, refactor Directory.Build.props
-- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI [skip ci]
+- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI
 - update commit prefix for git-cliff to include 'tests' and adjust documentation
 - remove trailing newline from file header template; add file headers
 - remove trailing backticks from CLI commands in README
@@ -47,7 +47,7 @@
 - update vm2.TestUtilities to version 2.1.0
 - update package versions in packages.lock.json to 10.0.9 and 10.0.300
 - update vm2.TestUtilities to version 2.1.1
-- changed comments and UI for clarity [skip ci]
+- changed comments and UI for clarity
 - add packages.lock.json with updated dependencies
 
 ## v1.0.0-preview.1 - 2026-05-21
@@ -63,7 +63,7 @@
 - fix typo in conventions for merge or copy action description
 - improve wording in CI warning message and conventions documentation
 - update vm2.TestUtilities to version 1.5.1 and remove unused dependencies
-- update changelog for v1.0.0-preview.1 [skip ci]
+- update changelog for v1.0.0-preview.1
 
 ## v1.0.0-preview.1 - 2026-05-21
 
